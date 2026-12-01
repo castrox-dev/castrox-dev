@@ -42,13 +42,21 @@
 | Projeto | O que é | Stack |
 |---|---|---|
 | **ISP NOC** + **agent** | Plataforma própria de monitoramento para provedores. O agent roda na rede do cliente, coleta ICMP, SNMP (v2c/v3) e API do MikroTik e envia por mTLS para a nuvem, que calcula incidentes e serve o painel em tempo real. Multi-tenant com RLS forçada no Postgres. | Go · Fiber · PostgreSQL · WebSocket · React |
-| **MapFiber** | App de campo para técnicos de fibra: mapa da rede, viabilidade de endereço, portas das CTOs, cabos, diagrama de emenda, rastreio de fibra até a OLT e modo offline. | Django · PostgreSQL · JavaScript · Mapbox |
-| **CliniChat** | Plataforma de atendimento por WhatsApp para clínicas: múltiplos números, agenda médica, lembretes, bot para pacientes e relatórios. | Node.js · TypeScript · Prisma · Socket.IO · Redis |
-| **Autorizar ONU** <br><sub>projeto para empresa</sub> | Webapp para o técnico provisionar ONUs Huawei/ZTE direto no IXC: lê o serial pela câmera, autoriza na OLT e fecha a OS com fotos. | Next.js · TypeScript · Neon |
+| **[MapFiber](https://github.com/castrox-dev/mapfiber)** | App de campo para técnicos de fibra: mapa da rede, viabilidade de endereço, portas das CTOs, cabos, diagrama de emenda, rastreio de fibra até a OLT e modo offline. | Django · PostgreSQL · JavaScript · Mapbox |
+| **[CliniChat](https://github.com/castrox-dev/clinichat)** | Plataforma de atendimento por WhatsApp para clínicas: múltiplos números, agenda médica, lembretes, bot para pacientes e relatórios. | Node.js · TypeScript · Prisma · Socket.IO · Redis |
+| **[CX Técnico](https://github.com/castrox-dev/autorizar-onu)** <br><sub>Autorizar ONU</sub> | Webapp para o técnico provisionar ONUs Huawei/ZTE direto no IXC: lê o serial pela câmera, autoriza na OLT e fecha a OS com fotos. | Next.js · TypeScript · Neon |
 | **Estoki** | Gestão de estoque mobile-first (PWA) com leitura de código de barras e QR Code, inventário e exportação para PDF/Excel. | React · TypeScript · Go · PWA |
 | **Plataforma de pagamentos** | Base de um gateway de cobranças: autenticação com sessões, CSRF, perfis e auditoria, painéis de vendedor e admin. | Go · Fiber · Next.js · PostgreSQL |
 
-> Parte destes projetos tem código privado (produtos próprios ou feitos para empresas). Posso mostrar em uma entrevista.
+> Parte destes projetos tem código privado (produtos comerciais ou feitos para empresas). Os links levam a vitrines com prints e detalhes técnicos. Posso mostrar o código em uma entrevista.
+
+### Projetos abertos
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| **[DevBrief News](https://github.com/castrox-dev/devbrief-news-bot)** | Bot que busca notícias em feeds RSS, resume com IA e envia briefing diário e alertas urgentes por Telegram, e-mail e site. | Python · PostgreSQL · Redis · Vercel Cron |
+| **[Finanças do Casal](https://github.com/castrox-dev/financas-casal)** | App de finanças para casais, sincronizado entre dois celulares, offline e com notificações. | JavaScript · PWA · Firebase · GitHub Actions |
+| **[CASTROX Optimizer](https://github.com/castrox-dev/castrox-optimizer)** | Otimizador portátil para Windows 10/11 com backup e reversão de tudo o que altera. | Python · CustomTkinter |
 
 ### Outros trabalhos
 
