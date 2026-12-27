@@ -51,7 +51,7 @@
 | **[ONU Authorization](https://github.com/castrox-dev/autorizar-onu)** | Web app for technicians to provision Huawei/ZTE ONUs directly in IXC: scans the serial number with the camera, authorizes it on the OLT and closes the work order with photos. | Next.js · TypeScript · Neon |
 | **Estoki** | Mobile-first inventory management (PWA) with barcode and QR code scanning, stock counts and PDF/Excel export. | React · TypeScript · Go · PWA |
 | **Payments platform** | Foundation for a payment gateway: session authentication, CSRF, roles and audit trail, seller and admin dashboards. | Go · Fiber · Next.js · PostgreSQL |
-| **[Vokix PC](https://www.vokix.com.br/)** | Windows diagnostics, cleanup and tuning tool: it explains each change, applies only what the user authorizes and keeps the previous values so they can be undone. Free edition plus Pro. Website in Portuguese. | Windows 10 |
+| **[Vokix PC](https://www.vokix.com.br/)** | Windows diagnostics, cleanup and tuning tool: it explains each change, applies only what the user authorizes and keeps the previous values so they can be undone. Free edition plus Pro. Website in Portuguese. | Windows 10 · JavaScript · Vercel · Neon · Mercado Pago |
 
 > Some of these projects have private code (commercial products or work made for companies). Links lead to showcase pages with details.
 
