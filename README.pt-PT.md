@@ -50,6 +50,7 @@
 | **[Autorizar ONU](https://github.com/castrox-dev/autorizar-onu)** | Aplicação web para o técnico aprovisionar ONU Huawei/ZTE diretamente no IXC: lê o número de série com a câmara, autoriza na OLT e fecha a ordem de serviço com fotografias. | Next.js · TypeScript · Neon |
 | **Estoki** | Gestão de stock pensada para telemóvel (PWA), com leitura de códigos de barras e QR, inventário e exportação para PDF/Excel. | React · TypeScript · Go · PWA |
 | **Plataforma de pagamentos** | Base de um gateway de cobranças: autenticação com sessões, CSRF, perfis e auditoria, painéis de vendedor e de administração. | Go · Fiber · Next.js · PostgreSQL |
+| **[Vokix PC](https://www.vokix.com.br/)** | Diagnóstico, limpeza e ajustes para Windows: explica cada alteração, só altera o que o utilizador autoriza e guarda os valores anteriores para anular. Edição gratuita e Pro. | Windows 10 |
 
 > Parte destes projetos tem código privado (produtos comerciais ou feitos para empresas). Os links levam a montras com detalhes.
 
@@ -59,7 +60,6 @@
 |---|---|---|
 | **[DevBrief News](https://github.com/castrox-dev/devbrief-news-bot)** | Bot que recolhe notícias de feeds RSS, resume-as com IA e envia um resumo diário e alertas urgentes por Telegram, e-mail e site. | Python · PostgreSQL · Redis · Vercel Cron |
 | **[Finanças do Casal](https://github.com/castrox-dev/financas-casal)** | Aplicação de finanças para casais, sincronizada entre dois telemóveis, com modo offline e notificações. | JavaScript · PWA · Firebase · GitHub Actions |
-| **[CASTROX Optimizer](https://github.com/castrox-dev/castrox-optimizer)** | Otimizador portátil para Windows 10/11 com cópia de segurança e reversão de tudo o que altera. | Python · CustomTkinter |
 
 ---
 
