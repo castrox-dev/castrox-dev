@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/castrox-dev/castrox-dev/blob/main/README.md">English</a> · <a href="https://github.com/castrox-dev/castrox-dev/blob/main/README.pt-BR.md">Português (Brasil)</a> · <b>Português (Portugal)</b>
+  <a href="https://github.com/castrox-dev/castrox-dev/blob/main/README.md">Português (Brasil)</a> · <a href="https://github.com/castrox-dev/castrox-dev/blob/main/README.en.md">English</a> · <b>Português (Portugal)</b>
 </p>
 
 <h1 align="center">Olá, sou o Marcelo Castro 👋</h1>

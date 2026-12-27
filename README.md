@@ -1,12 +1,12 @@
 <p align="center">
-  <b>English</b> · <a href="https://github.com/castrox-dev/castrox-dev/blob/main/README.pt-BR.md">Português (Brasil)</a> · <a href="https://github.com/castrox-dev/castrox-dev/blob/main/README.pt-PT.md">Português (Portugal)</a>
+  <b>Português (Brasil)</b> · <a href="https://github.com/castrox-dev/castrox-dev/blob/main/README.en.md">English</a> · <a href="https://github.com/castrox-dev/castrox-dev/blob/main/README.pt-PT.md">Português (Portugal)</a>
 </p>
 
-<h1 align="center">Hi, I'm Marcelo Castro 👋</h1>
+<h1 align="center">Olá, eu sou o Marcelo Castro 👋</h1>
 
 <p align="center">
-  <b>Full stack developer</b> from Brazil · Go · TypeScript · Python<br>
-  I build systems for <b>internet providers (ISP/FTTH)</b>, WhatsApp automations and SaaS.
+  <b>Desenvolvedor full stack</b> · Go · TypeScript · Python<br>
+  Crio sistemas para <b>provedores de internet (ISP/FTTH)</b>, automação com WhatsApp e SaaS.
 </p>
 
 <p align="center">
@@ -15,14 +15,14 @@
 
 ---
 
-### About me
+### Sobre mim
 
-- 🛠️ I work from the back end to field apps: **Go APIs**, **React/Next.js dashboards** and **Django systems**.
-- 📡 Much of what I build is for **internet providers**: network monitoring, fibre (FTTH) mapping, ONU provisioning and integration with **IXC Provedor** (a Brazilian ISP management system).
-- 🔐 I care about security and what goes to production: mTLS, Postgres Row Level Security, argon2id/JWT, CSRF and automated tests.
-- ✉️ I'm more comfortable in writing than on calls, so messages work best.
+- 🛠️ Desenvolvo do back-end ao app de campo: **APIs em Go**, **painéis em React/Next.js** e **sistemas em Django**.
+- 📡 Boa parte do que construo é para **provedores de internet**: monitoramento de rede, mapa de fibra (FTTH), provisionamento de ONU e integração com o **IXC Provedor**.
+- 🔐 Me preocupo com segurança e com o que vai para produção: mTLS, Row Level Security no Postgres, argon2id/JWT, CSRF e testes automatizados.
+- 🎯 Busco minha próxima oportunidade como **Desenvolvedor Júnior**.
 
-### Technologies
+### Tecnologias
 
 <p>
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
@@ -41,29 +41,29 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
 </p>
 
-### Featured projects
+### Projetos em destaque
 
-| Project | What it is | Stack |
+| Projeto | O que é | Stack |
 |---|---|---|
-| **ISP NOC** + **agent** | My own monitoring platform for providers. The agent runs on the customer's network, collects ICMP, SNMP (v2c/v3) and MikroTik API data and sends it over mTLS to the cloud, which computes incidents and serves a real-time dashboard. Multi-tenant with forced RLS in Postgres. | Go · Fiber · PostgreSQL · WebSocket · React |
-| **[MapFiber](https://github.com/castrox-dev/mapfiber)** | Field app for fibre technicians: network map, address coverage check, distribution box (CTO) ports, cables, splice diagram, fibre tracing to the OLT and offline mode. | Django · PostgreSQL · JavaScript · Mapbox |
-| **[CliniChat](https://github.com/castrox-dev/clinichat)** | WhatsApp service platform for clinics: multiple numbers, medical scheduling, reminders, patient bot and reports. | Node.js · TypeScript · Prisma · Socket.IO · Redis |
-| **[ONU Authorization](https://github.com/castrox-dev/autorizar-onu)** | Web app for technicians to provision Huawei/ZTE ONUs directly in IXC: scans the serial number with the camera, authorizes it on the OLT and closes the work order with photos. | Next.js · TypeScript · Neon |
-| **Estoki** | Mobile-first inventory management (PWA) with barcode and QR code scanning, stock counts and PDF/Excel export. | React · TypeScript · Go · PWA |
-| **Payments platform** | Foundation for a payment gateway: session authentication, CSRF, roles and audit trail, seller and admin dashboards. | Go · Fiber · Next.js · PostgreSQL |
-| **[Vokix PC](https://www.vokix.com.br/)** | Windows diagnostics, cleanup and tuning tool: it explains each change, applies only what the user authorizes and keeps the previous values so they can be undone. Free edition plus Pro. Website in Portuguese. | Windows 10 · JavaScript · Vercel · Neon · Mercado Pago |
+| **ISP NOC** + **agent** | Plataforma própria de monitoramento para provedores. O agent roda na rede do cliente, coleta ICMP, SNMP (v2c/v3) e API do MikroTik e envia por mTLS para a nuvem, que calcula incidentes e serve o painel em tempo real. Multi-tenant com RLS forçada no Postgres. | Go · Fiber · PostgreSQL · WebSocket · React |
+| **[MapFiber](https://github.com/castrox-dev/mapfiber)** | App de campo para técnicos de fibra: mapa da rede, viabilidade de endereço, portas das CTOs, cabos, diagrama de emenda, rastreio de fibra até a OLT e modo offline. | Django · PostgreSQL · JavaScript · Mapbox |
+| **[CliniChat](https://github.com/castrox-dev/clinichat)** | Plataforma de atendimento por WhatsApp para clínicas: múltiplos números, agenda médica, lembretes, bot para pacientes e relatórios. | Node.js · TypeScript · Prisma · Socket.IO · Redis |
+| **[CX Técnico](https://github.com/castrox-dev/autorizar-onu)** <br><sub>Autorizar ONU</sub> | Webapp para o técnico provisionar ONUs Huawei/ZTE direto no IXC: lê o serial pela câmera, autoriza na OLT e fecha a OS com fotos. | Next.js · TypeScript · Neon |
+| **Estoki** | Gestão de estoque mobile-first (PWA) com leitura de código de barras e QR Code, inventário e exportação para PDF/Excel. | React · TypeScript · Go · PWA |
+| **Plataforma de pagamentos** | Base de um gateway de cobranças: autenticação com sessões, CSRF, perfis e auditoria, painéis de vendedor e admin. | Go · Fiber · Next.js · PostgreSQL |
+| **[Vokix PC](https://www.vokix.com.br/)** | Diagnóstico, limpeza e ajustes para Windows: explica cada mudança, só altera o que o usuário autoriza e guarda os valores anteriores para desfazer. Edição grátis e Pro. | Windows 10 · JavaScript · Vercel · Neon · Mercado Pago |
 
-> Some of these projects have private code (commercial products or work made for companies). Links lead to showcase pages with details.
+> Parte destes projetos tem código privado (produtos comerciais ou feitos para empresas). Os links levam a vitrines com prints e detalhes técnicos. Posso mostrar o código em uma entrevista.
 
-### Open projects
+### Projetos abertos
 
-| Project | What it is | Stack |
+| Projeto | O que é | Stack |
 |---|---|---|
-| **[DevBrief News](https://github.com/castrox-dev/devbrief-news-bot)** | Bot that collects news from RSS feeds, summarizes them with AI and sends a daily briefing and urgent alerts by Telegram, email and web. | Python · PostgreSQL · Redis · Vercel Cron |
-| **[Couple Finances](https://github.com/castrox-dev/financas-casal)** | Finance app for couples, synced between two phones, with offline mode and notifications. | JavaScript · PWA · Firebase · GitHub Actions |
+| **[DevBrief News](https://github.com/castrox-dev/devbrief-news-bot)** | Bot que busca notícias em feeds RSS, resume com IA e envia briefing diário e alertas urgentes por Telegram, e-mail e site. | Python · PostgreSQL · Redis · Vercel Cron |
+| **[Finanças do Casal](https://github.com/castrox-dev/financas-casal)** | App de finanças para casais, sincronizado entre dois celulares, offline e com notificações. | JavaScript · PWA · Firebase · GitHub Actions |
 
 ---
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/castrox1">Let's talk on LinkedIn</a>
+  <a href="https://www.linkedin.com/in/castrox1">Vamos conversar no LinkedIn</a>
 </p>
