@@ -62,10 +62,6 @@
 | **[Couple Finances](https://github.com/castrox-dev/financas-casal)** | Finance app for couples, synced between two phones, with offline mode and notifications. | JavaScript · PWA · Firebase · GitHub Actions |
 | **[CASTROX Optimizer](https://github.com/castrox-dev/castrox-optimizer)** | Portable Windows 10/11 optimizer that can back up and revert everything it changes. | Python · CustomTkinter |
 
-### Other work
-
-I also build websites and landing pages for local businesses, such as Cadilho Móveis Planejados.
-
 ---
 
 <p align="center">

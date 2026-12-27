@@ -62,11 +62,6 @@
 | **[Finanças do Casal](https://github.com/castrox-dev/financas-casal)** | App de finanças para casais, sincronizado entre dois celulares, offline e com notificações. | JavaScript · PWA · Firebase · GitHub Actions |
 | **[CASTROX Optimizer](https://github.com/castrox-dev/castrox-optimizer)** | Otimizador portátil para Windows 10/11 com backup e reversão de tudo o que altera. | Python · CustomTkinter |
 
-### Outros trabalhos
-
-Também desenvolvo sites e landing pages para empresas locais, como
-[Cadilho Móveis Planejados](https://github.com/castrox-dev/cadilho-moveis-planejados).
-
 ---
 
 <p align="center">
