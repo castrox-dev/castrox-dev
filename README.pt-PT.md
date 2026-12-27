@@ -63,7 +63,7 @@
 
 ### Outros trabalhos
 
-Também desenvolvo sites e landing pages para empresas locais, como a São Clementes e a Cadilho Móveis Planejados.
+Também desenvolvo sites e landing pages para empresas locais, como a Cadilho Móveis Planejados.
 
 ---
 

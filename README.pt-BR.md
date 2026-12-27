@@ -65,7 +65,6 @@
 ### Outros trabalhos
 
 Também desenvolvo sites e landing pages para empresas locais, como
-[São Clementes](https://github.com/castrox-dev/sao-clementes) e
 [Cadilho Móveis Planejados](https://github.com/castrox-dev/cadilho-moveis-planejados).
 
 ---

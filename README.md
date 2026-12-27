@@ -64,7 +64,7 @@
 
 ### Other work
 
-I also build websites and landing pages for local businesses, such as São Clementes and Cadilho Móveis Planejados.
+I also build websites and landing pages for local businesses, such as Cadilho Móveis Planejados.
 
 ---
 
